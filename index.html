@@ -1035,29 +1035,35 @@ body.theme-summer #season-deco::after{
         </div>
       </article>
 
-      <!-- PROJECT 3 — AoT: xavfsizlik va monitoring tizimi -->
+            <!-- PROJECT 3 — AoT: onlayn kamera va yuz aniqlash tizimi -->
       <article class="card reveal">
         <div class="card-media">
           <div class="card-status">Asosiy loyiha!</div>
-          <!-- TODO: LOYIHA RASMI — displey, kameralar yoki barmoq skaneri
-               rasmini shu yerga qo'ying -->
-          <div class="noimg"><br></div>
+          <!-- TODO: LOYIHA RASMI — pastdagi src="..." o'rniga o'z rasmingizni
+               (data:image/...;base64,.... yoki fayl nomi) qo'ying,
+               shundan keyin pastdagi <div class="noimg"> qatorini o'chirib tashlang -->
+          <img src="RASM_MANZILINI_SHU_YERGA_QOYING" alt="AoT — onlayn kamera tizimi rasmi">
+          <!-- <div class="noimg">// rasm hali yuklanmagan<br></div> -->
         </div>
         <div class="card-body">
           <span class="card-tag">Xavfsizlik · IoT</span>
-          <h3>AoT — Aqlli kuzatuv va xavfsizlik tizimi</h3>
+          <h3>AoT — Onlayn kamera va yuz aniqlash tizimi</h3>
           <p>
-            <!-- TODO: LOYIHA TAVSIFI -->
-            Displeyga ulangan 2 ta kamera, eshik uchun barmoq skaner sensori
-            va ovoz eshituvchi/yozib oluvchi dinamik modulga ega tizim.
-            Telefon orqali saytdan kameralarni kuzatish, ovozni eshitish
-            va ovoz yuborish imkoniyati mavjud.
+            ESP32 asosidagi onlayn kamera: video oqimni real vaqtda saytga
+            uzatadi va istalgan joydan jonli tomosha qilish mumkin. Tizim
+            kadrlarni tahlil qilib, agar notanish yuz aniqlansa, avtomatik
+            ravishda Telegram botga xabar yuboradi — aniqlangan shaxsning
+            suratini va aynan qachon aniqlanganini (vaqtini) birga jo'natadi.
+          </p>
+          <p style="margin-bottom:16px;">
+            <a class="school-link" href="https://vexoriq.github.io/Camera-online-esp32/live_stream.html"
+               target="_blank" rel="noopener">🔴 Jonli translatsiyani ko'rish →</a>
           </p>
           <div class="chip-row">
-            <span class="chip">2x Kamera</span>
-            <span class="chip">Barmoq skaner</span>
-            <span class="chip">Ovoz moduli</span>
-            <span class="chip">Masofaviy boshqaruv</span>
+            <span class="chip">ESP32-CAM</span>
+            <span class="chip">Jonli translatsiya</span>
+            <span class="chip">Yuz aniqlash</span>
+            <span class="chip">Telegram bot xabarnoma</span>
           </div>
         </div>
       </article>
